@@ -11,34 +11,12 @@ const Footer: React.FC = () => {
 
   return (
     <footer className="relative overflow-hidden text-white">
-      {/* Cosmic Banner + Wave Footer */}
+      {/* Footer Banner */}
       <div
-        className="relative bg-cover bg-center pt-12 pb-8 sm:pt-16 sm:pb-10"
+        className="relative bg-cover bg-center pt-44 pb-8 sm:pt-60 sm:pb-10 lg:pt-72"
         style={{ backgroundImage: "url('/assets/footer-bg.jpg')" }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-[#2a0e4d]/35 via-[#2a0e4d]/25 to-[#220a3f]/90 pointer-events-none" />
-
-        {/* Centered Brand Showcase */}
-        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center pb-10 sm:pb-12">
-          <Link to="/" className="inline-flex flex-col items-center group">
-            <img
-              src="/logo.png"
-              alt="Fabíola Piovesan | Inuá"
-              className="h-24 sm:h-28 w-auto object-contain mb-4 drop-shadow-[0_0_24px_rgba(255,255,255,0.4)] group-hover:scale-105 transition-transform duration-300"
-            />
-            <span className="text-3xl sm:text-4xl lg:text-5xl font-serif font-semibold tracking-tight text-white drop-shadow-[0_2px_12px_rgba(24,8,48,0.85)]">
-              Fabíola Piovesan <span className="italic text-gold">| Inuá</span>
-            </span>
-          </Link>
-
-          <div className="mt-3 flex items-center justify-center gap-3 max-w-md mx-auto">
-            <span className="h-px flex-1 bg-gold/80" />
-            <span className="text-[11px] sm:text-xs font-medium tracking-[0.28em] uppercase text-white/95 drop-shadow">
-              {t.footer.channelerSubtitle}
-            </span>
-            <span className="h-px flex-1 bg-gold/80" />
-          </div>
-        </div>
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-[#1e0939]/90 pointer-events-none" />
 
         {/* Bottom Purple-to-Aqua Bar */}
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
