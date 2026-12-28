@@ -41,7 +41,7 @@ const Contact: React.FC = () => {
   };
 
   return (
-    <div className="animate-fadeIn pb-24">
+    <div className="animate-fadeIn">
       <section className="py-24 bg-gradient-to-b from-purple-50 to-white text-center">
         <div className="max-w-4xl mx-auto px-4">
           <h1 className="text-6xl font-serif text-purple-950 mb-6 italic">
@@ -51,54 +51,59 @@ const Contact: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-24">
+      <section
+        className="relative bg-cover bg-center py-24 overflow-hidden"
+        style={{ backgroundImage: "url('/assets/contact-bg.jpg')" }}
+      >
+        <div className="absolute inset-0 bg-black/40 pointer-events-none" />
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
           <div>
-            <h2 className="text-4xl font-serif text-purple-950 mb-10 italic">{t.contact.infoTitle}</h2>
+            <h2 className="text-4xl font-serif text-white mb-10 italic drop-shadow-sm">{t.contact.infoTitle}</h2>
             <div className="space-y-10 mb-16">
               <div className="flex items-center group">
-                <div className="w-16 h-16 bg-white border border-purple-100 rounded-3xl shadow-sm flex items-center justify-center text-purple-400 mr-8 group-hover:bg-purple-50 transition-all duration-500">
+                <div className="w-16 h-16 bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl shadow-sm flex items-center justify-center text-gold mr-8 group-hover:bg-white/25 transition-all duration-500">
                   <Mail size={24} />
                 </div>
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-widest text-purple-300 mb-1">{t.contact.email.title}</p>
-                  <p className="text-purple-900 font-medium text-lg">{t.contact.email.text}</p>
+                  <p className="text-[10px] font-bold uppercase tracking-widest text-purple-200 mb-1">{t.contact.email.title}</p>
+                  <p className="text-white font-medium text-lg drop-shadow-sm">{t.contact.email.text}</p>
                 </div>
               </div>
               <div className="flex items-center group">
-                <div className="w-16 h-16 bg-white border border-purple-100 rounded-3xl shadow-sm flex items-center justify-center text-purple-400 mr-8 group-hover:bg-purple-50 transition-all duration-500">
+                <div className="w-16 h-16 bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl shadow-sm flex items-center justify-center text-gold mr-8 group-hover:bg-white/25 transition-all duration-500">
                   <Phone size={24} />
                 </div>
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-widest text-purple-300 mb-1">{t.contact.phone.title}</p>
-                  <p className="text-purple-900 font-medium text-lg">{t.contact.phone.text}</p>
+                  <p className="text-[10px] font-bold uppercase tracking-widest text-purple-200 mb-1">{t.contact.phone.title}</p>
+                  <p className="text-white font-medium text-lg drop-shadow-sm">{t.contact.phone.text}</p>
                 </div>
               </div>
               <div className="flex items-center group">
-                <div className="w-16 h-16 bg-white border border-purple-100 rounded-3xl shadow-sm flex items-center justify-center text-purple-400 mr-8 group-hover:bg-purple-50 transition-all duration-500">
+                <div className="w-16 h-16 bg-white/15 backdrop-blur-md border border-white/25 rounded-3xl shadow-sm flex items-center justify-center text-gold mr-8 group-hover:bg-white/25 transition-all duration-500">
                   <MapPin size={24} />
                 </div>
                 <div>
-                  <p className="text-[10px] font-bold uppercase tracking-widest text-purple-300 mb-1">{t.contact.address.title}</p>
-                  <p className="text-purple-900 font-medium text-lg">{t.contact.address.text}</p>
+                  <p className="text-[10px] font-bold uppercase tracking-widest text-purple-200 mb-1">{t.contact.address.title}</p>
+                  <p className="text-white font-medium text-lg drop-shadow-sm">{t.contact.address.text}</p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-purple-50/50 p-8 rounded-[2.5rem] border border-purple-100/50">
-              <h4 className="text-purple-900 font-bold mb-6 uppercase tracking-widest text-xs">Siga a nossa jornada:</h4>
-              <div className="flex space-x-8">
-                <a href="https://www.instagram.com/fabiola.inua/" target="_blank" rel="noopener noreferrer" className="flex items-center text-purple-700/60 hover:text-purple-400 transition-colors">
+            <div className="bg-white/10 backdrop-blur-md p-8 rounded-[2.5rem] border border-white/20">
+              <h4 className="text-gold font-bold mb-6 uppercase tracking-widest text-xs">Siga a nossa jornada:</h4>
+              <div className="flex flex-wrap gap-6 sm:space-x-8 sm:gap-0">
+                <a href="https://www.instagram.com/fabiola.inua/" target="_blank" rel="noopener noreferrer" className="flex items-center text-white/90 hover:text-gold transition-colors">
                   <Instagram size={24} className="mr-3" /> @fabiola.inua
                 </a>
-                <a href="https://www.youtube.com/@fabiola_inua" target="_blank" rel="noopener noreferrer" className="flex items-center text-purple-700/60 hover:text-purple-400 transition-colors">
+                <a href="https://www.youtube.com/@fabiola_inua" target="_blank" rel="noopener noreferrer" className="flex items-center text-white/90 hover:text-gold transition-colors">
                   <Youtube size={24} className="mr-3" /> Fabíola Piovesan | Inuá
                 </a>
               </div>
             </div>
           </div>
 
-          <div className="bg-white/60 backdrop-blur-xl p-12 md:p-16 rounded-[4rem] shadow-2xl shadow-purple-900/5 border border-purple-100/50">
+          <div className="bg-white/90 backdrop-blur-xl p-12 md:p-16 rounded-[4rem] shadow-2xl shadow-black/30 border border-white/40">
             {submitted ? (
               <div className="text-center py-8 space-y-6">
                 <div className="w-16 h-16 rounded-full bg-purple-100 text-deep-violet flex items-center justify-center mx-auto">
@@ -188,6 +193,7 @@ const Contact: React.FC = () => {
               </form>
             )}
           </div>
+        </div>
         </div>
       </section>
     </div>
