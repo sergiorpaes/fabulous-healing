@@ -163,7 +163,7 @@ const Services: React.FC = () => {
       </section>
 
       {/* Bottom CTA Banner */}
-      <section className="bg-[#fdfcfe] py-14 sm:py-16 px-4 sm:px-6 lg:px-8">
+      <section id="orientacao" className="scroll-mt-28 bg-[#fdfcfe] py-14 sm:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto rounded-[2rem] bg-gradient-to-r from-[#f3edf8] via-[#edf5fa] to-[#dbf2f6] p-6 sm:p-10 shadow-lg shadow-purple-900/5 border border-purple-100/60 relative overflow-hidden">
           {/* Subtle Sacred Geometry Watermark */}
           <svg

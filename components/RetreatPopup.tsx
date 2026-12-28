@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import { X, Calendar, MapPin, Sparkles, ArrowRight } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
 
 const SESSION_KEY = 'inua_retreat_popup_seen';
 
 const RetreatPopup: React.FC = () => {
   const { t } = useLanguage();
+  const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
   const [hasBeenSeen, setHasBeenSeen] = useState(() => {
     try {
@@ -57,6 +59,11 @@ const RetreatPopup: React.FC = () => {
     } catch {
       // Ignore storage errors in private browsing modes
     }
+  };
+
+  const handleDismissToGuidance = () => {
+    handleClose();
+    navigate('/servicos#orientacao');
   };
 
   const handleOpenReminder = () => {
