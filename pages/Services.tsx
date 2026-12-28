@@ -189,7 +189,7 @@ const Services: React.FC = () => {
               <img
                 src="/assets/exp-cta-services.jpg"
                 alt={t.services.bottomCta.title}
-                className="w-full h-60 sm:h-68 object-cover object-[50%_35%] rounded-2xl shadow-md"
+                className="w-full h-60 sm:h-68 object-cover object-center rounded-2xl shadow-md"
               />
             </div>
 
