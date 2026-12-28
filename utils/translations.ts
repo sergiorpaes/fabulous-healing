@@ -260,8 +260,8 @@ export const translations = {
             youtubeCta: 'Ver no YouTube',
             items: {
                 meditation: {
-                    title: '21 Mantras falados: vida fabulosa.',
-                    description: 'Mantras curtos para escutar logo ao dormir ou ao acordar. Disponíveis em Português, Inglês e Espanhol.',
+                    title: '18 decretos para uma vida fabulosa',
+                    description: 'Decretos para escutar ao dormir ou repetir quando quiseres com frequências de cura da equipe da Fabíola. Disponíveis em Português, Inglês e Espanhol. Voz original de Fabíola. Grátis: PDF.',
                 },
                 ebook: {
                     title: 'E-book: Vida Fabulosa',
@@ -671,8 +671,8 @@ Além disso, o Fabíola Piovesan | Inuá não garante ou faz qualquer representa
             youtubeCta: 'Ver en YouTube',
             items: {
                 meditation: {
-                    title: '21 Mantras hablados: vida fabulosa.',
-                    description: 'Mantras cortos para escuchar antes de dormir o al despertar. Disponibles en Portugués, Inglés y Español.',
+                    title: '18 decretos para una vida fabulosa',
+                    description: 'Decretos para escuchar al dormir o repetir cuando quieras con frecuencias de sanación del equipo de Fabíola. Disponibles en Portugués, Inglés y Español. Voz original de Fabíola. Gratis: PDF.',
                 },
                 ebook: {
                     title: 'E-book: Vida Fabulosa',
@@ -1082,8 +1082,8 @@ Además, Fabíola Piovesan | Inuá no garantiza ni hace ninguna representación 
             youtubeCta: 'Watch on YouTube',
             items: {
                 meditation: {
-                    title: '21 Spoken Mantras: Fabulous Life.',
-                    description: 'Short mantras to listen to before sleep or upon waking up. Available in Portuguese, English, and Spanish.',
+                    title: '18 Decrees for a Fabulous Life',
+                    description: 'Decrees to listen to while sleeping or repeat whenever you wish with healing frequencies from Fabíola’s team. Available in Portuguese, English, and Spanish. Original voice by Fabíola. Free: PDF.',
                 },
                 ebook: {
                     title: 'E-book: Fabulous Life',
