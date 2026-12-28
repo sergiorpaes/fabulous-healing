@@ -3,6 +3,7 @@ import React, { useEffect } from 'react';
 import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import RetreatPopup from './components/RetreatPopup';
 import Home from './pages/Home';
 import About from './pages/About';
 import Services from './pages/Services';
@@ -43,6 +44,7 @@ const App: React.FC = () => {
             </Routes>
           </main>
           <Footer />
+          <RetreatPopup />
         </div>
       </Router>
     </LanguageProvider>

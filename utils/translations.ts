@@ -2,6 +2,20 @@ export type Language = 'pt' | 'es' | 'en';
 
 export const translations = {
     pt: {
+        retreatPopup: {
+            badge: 'Próximo Retiro • Vagas Limitadas',
+            title: 'Retiro Imersivo de Cura & Expansão',
+            description: 'Um encontro transformador com Fabíola Piovesan para reconexão profunda, frequências sonoras, geometrias sagradas e alinhamento energético.',
+            dateLabel: 'Data',
+            dateValue: 'Em breve • A definir',
+            locationLabel: 'Local',
+            locationValue: 'Presencial • A definir',
+            cta: 'Quero saber mais',
+            dismiss: 'Agora não',
+            reminderLabel: 'Próximo Retiro',
+            closeAriaLabel: 'Fechar aviso do retiro',
+            whatsappMessage: 'Olá! Vi o aviso no site e gostaria de saber mais informações sobre o próximo retiro.',
+        },
         navbar: {
             home: 'Início',
             about: 'Sobre',
@@ -399,6 +413,20 @@ Além disso, o Fabíola Piovesan | Inuá não garante ou faz qualquer representa
         },
     },
     es: {
+        retreatPopup: {
+            badge: 'Próximo Retiro • Plazas Limitadas',
+            title: 'Retiro Inmersivo de Sanación y Expansión',
+            description: 'Un encuentro transformador con Fabíola Piovesan para una reconexión profunda, frecuencias sonoras, geometrías sagradas y alineación energética.',
+            dateLabel: 'Fecha',
+            dateValue: 'Próximamente • Por definir',
+            locationLabel: 'Lugar',
+            locationValue: 'Presencial • Por definir',
+            cta: 'Quiero saber más',
+            dismiss: 'Ahora no',
+            reminderLabel: 'Próximo Retiro',
+            closeAriaLabel: 'Cerrar aviso del retiro',
+            whatsappMessage: '¡Hola! Vi el aviso en el sitio web y me gustaría recibir más información sobre el próximo retiro.',
+        },
         navbar: {
             home: 'Inicio',
             about: 'Sobre Mí',
@@ -796,6 +824,20 @@ Además, Fabíola Piovesan | Inuá no garantiza ni hace ninguna representación 
         },
     },
     en: {
+        retreatPopup: {
+            badge: 'Upcoming Retreat • Limited Spots',
+            title: 'Immersive Healing & Expansion Retreat',
+            description: 'A transformative gathering with Fabíola Piovesan for deep reconnection, sound frequencies, sacred geometries, and energetic alignment.',
+            dateLabel: 'Date',
+            dateValue: 'Coming soon • TBA',
+            locationLabel: 'Location',
+            locationValue: 'In-person • TBA',
+            cta: 'Learn more',
+            dismiss: 'Not now',
+            reminderLabel: 'Upcoming Retreat',
+            closeAriaLabel: 'Close retreat announcement',
+            whatsappMessage: 'Hello! I saw the announcement on the website and would like more information about the upcoming retreat.',
+        },
         navbar: {
             home: 'Home',
             about: 'About',
