@@ -187,9 +187,9 @@ const Services: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
             <div className="lg:col-span-5">
               <img
-                src="/assets/exp-cta.jpg"
+                src="/assets/exp-cta-services.jpg"
                 alt={t.services.bottomCta.title}
-                className="w-full h-60 sm:h-68 object-cover rounded-2xl shadow-md"
+                className="w-full h-60 sm:h-68 object-cover object-[50%_35%] rounded-2xl shadow-md"
               />
             </div>
 
