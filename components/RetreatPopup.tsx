@@ -70,7 +70,7 @@ const RetreatPopup: React.FC = () => {
     setIsOpen(true);
   };
 
-  const whatsappUrl = `https://wa.me/34607373858?text=${encodeURIComponent(t.retreatPopup.whatsappMessage)}`;
+  const retreatFormUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSe_zkfVzllB7TULsCkltoQ1vsFA2qsjlu2pPpwzcqkVi5vAYQ/viewform';
 
   return (
     <>
@@ -154,7 +154,7 @@ const RetreatPopup: React.FC = () => {
 
               <div className="flex flex-col sm:flex-row gap-3 pt-1">
                 <a
-                  href={whatsappUrl}
+                  href={retreatFormUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={handleClose}
