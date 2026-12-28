@@ -93,7 +93,7 @@ export const translations = {
                 ],
             },
             stats: {
-                experience: { value: '15+', label: 'Anos de Prática' },
+                experience: { value: '10+', label: 'Anos Atuando' },
                 lives: { value: '10k+', label: 'Vidas Tocadas' },
             },
             journey: {
@@ -490,7 +490,7 @@ Além disso, o Fabíola Piovesan | Inuá não garante ou faz qualquer representa
                 ],
             },
             stats: {
-                experience: { value: '15+', label: 'Años de Práctica' },
+                experience: { value: '10+', label: 'Años Actuando' },
                 lives: { value: '10k+', label: 'Vidas Tocadas' },
             },
             journey: {
@@ -887,7 +887,7 @@ Además, Fabíola Piovesan | Inuá no garantiza ni hace ninguna representación 
                 ],
             },
             stats: {
-                experience: { value: '15+', label: 'Years of Practice' },
+                experience: { value: '10+', label: 'Years Active' },
                 lives: { value: '10k+', label: 'Lives Touched' },
             },
             journey: {
