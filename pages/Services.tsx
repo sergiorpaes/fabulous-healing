@@ -20,7 +20,7 @@ const CARD_MEDIA: Record<string, { image: string; icon: React.ReactNode }> = {
     icon: <Flower2 className="w-5 h-5 text-[#6b3fa0] shrink-0" />,
   },
   'semente-expansao': {
-    image: '/assets/exp-semente-expansao.jpg',
+    image: '/assets/exp-semente-expansao-card.jpg',
     icon: <Sparkles className="w-5 h-5 text-[#6b3fa0] shrink-0" />,
   },
   arcturiano: {
